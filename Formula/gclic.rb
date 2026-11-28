@@ -1,25 +1,25 @@
 class Gclic < Formula
   desc "A git TUI: staging, a branch graph, comparisons and reviews, in the terminal or beside the code in Neovim"
   homepage "https://github.com/chuan97/gclic"
-  version "0.9.0"
+  version "0.9.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/chuan97/gclic/releases/download/v0.9.0/gclic-aarch64-apple-darwin.tar.gz"
-      sha256 "4a6102ee6536927d2acb2d4fa91dbbc5d8422dce61f37316f102436cec44fed8"
+      url "https://github.com/chuan97/gclic/releases/download/v0.9.1/gclic-aarch64-apple-darwin.tar.gz"
+      sha256 "bb342df145d4e08a5d768ba99722895bdb9ea223a8ae9c8a95ec18d9aa2d5a0c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/chuan97/gclic/releases/download/v0.9.0/gclic-x86_64-apple-darwin.tar.gz"
-      sha256 "fe1447fff08869f02b308a8e78d1bcc5d9d99a7f2639841a4a370dea34f24ff1"
+      url "https://github.com/chuan97/gclic/releases/download/v0.9.1/gclic-x86_64-apple-darwin.tar.gz"
+      sha256 "3bc976dcb0379d03f70fb98a94add22b909860a2110f1329445858b13bb62997"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/chuan97/gclic/releases/download/v0.9.0/gclic-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7d90bf69033cf055ff75027a7d477f18c1e78835e6ea178041f5067c5f5e089e"
+      url "https://github.com/chuan97/gclic/releases/download/v0.9.1/gclic-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cbdf02baf2c45a8dd89c3d4477a379ed79e95145f1ac46b888385766d1a06b25"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/chuan97/gclic/releases/download/v0.9.0/gclic-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d9a803426fcf6e3d90a4d65078c9ff1d91f90299683a3d67af9132bf26c97270"
+      url "https://github.com/chuan97/gclic/releases/download/v0.9.1/gclic-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "db028db91147603fe5f0b20678c6a30af358d8a36ad0fd7b53749e901f23ad0d"
     end
   end
   license "MIT"
